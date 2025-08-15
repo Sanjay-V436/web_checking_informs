@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WEB CHECK-IN FORMS</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+<body>
+  <div class="form-container">
+    <h1>WEB CHECK-IN</h1>
+    <h2>Enter the required details</h2>
+
+    <form id="WebForm">
+      <p>
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="Enter your Name" required>
+      </p>
+      <p>
+        <label for="contactno">Contact.no</label>
+        <input type="text" name="contactno" id="contactno" placeholder="Contact.no" required>
+      </p>
+      <p>
+        <label for="email">Email id</label>
+        <input type="email" name="email" id="email" required placeholder="Email_id">
+      </p>
+      <p>
+        <label for="Purpose">Purpose Of Visit</label>
+        <select id="Purpose" name="Purpose" required>
+          <option value="">--Select--</option>
+          <option value="MV">Maintenance Visit</option>
+          <option value="Service">Repair</option>
+          <option value="Installation">Installation</option>
+        </select>
+      </p>
+      <p>
+        <label for="Location">Location Name</label>
+        <input type="text" name="Location" id="Location" placeholder="Location" required>
+      </p>
+      <p>
+        <label for="DeviceName">Device Name</label>
+        <input type="text" name="DeviceName" id="DeviceName" placeholder="Device Name" required>
+      </p>
+      <p>
+        <label for="SerialNo">SerialNo</label>
+        <input type="text" name="SerialNo" id="SerialNo" placeholder="Serial No" required>
+      </p>
+      <p>
+        <label for="Clientname">Clientname</label>
+        <input type="text" name="Clientname" id="Clientname" placeholder="Client Name" required>
+      </p>
+      <p>
+        <label for="Remarks">Remarks</label>
+        <textarea id="Remarks" name="Remarks" rows="8" cols="40" placeholder="enter the text here"></textarea>
+      </p>
+
+      <button type="submit">SUBMIT</button>
+    </form>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
